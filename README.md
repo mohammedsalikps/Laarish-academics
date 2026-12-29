@@ -29,6 +29,7 @@ and explanations along the way, and learners earn XP, coins, stars and achieveme
 - [Adding official content and videos](#adding-official-content-and-videos)
 - [Deployment](#deployment)
 - [Demo vs production](#demo-vs-production)
+- [License](#license)
 
 </details>
 
@@ -457,3 +458,7 @@ the on-device demo answers and labels them as such.
 Before collecting any account-based child data, put in place guardian consent, data minimisation, retention limits,
 deletion on request, and an assessment against applicable law (for example India's Digital Personal Data Protection
 Act, 2023, and laws such as COPPA or GDPR for other regions). This demo does not claim compliance with any of them.
+
+## License
+
+No license has been chosen yet; all rights reserved by the author until one is added.

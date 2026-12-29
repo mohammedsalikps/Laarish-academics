@@ -59,3 +59,8 @@ CI runs the same steps (plus `npm run media:check`) on every push and pull reque
 - Keep each pull request to one change, with a short description of what changes for learners.
 - Write commit messages in the imperative ("Add clock game hints"), with details in the body when useful.
 - Fill in the pull request checklist.
+
+## AI-assisted development
+
+Parts of this project are developed with [Claude Code](https://claude.com/claude-code). AI-assisted commits carry a
+`Co-Authored-By: Claude` trailer, and all changes are reviewed by the maintainer before they are merged.
